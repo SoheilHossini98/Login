@@ -1,0 +1,10 @@
+body{
+    margin: 0;
+}
+.welcom{
+    background-color: #0B1D3A;
+    color: white;
+    text-align: center;
+    padding: 2em;
+    text-shadow: -1px 1px 1px gray;
+}
