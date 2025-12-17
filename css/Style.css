@@ -1,10 +1,35 @@
 body{
     margin: 0;
 }
+@font-face {
+    font-family: IranYekan;
+    src: url('./Font/Font.woff');
+}
+*{
+    font-family: IranYekan;
+}
 .welcom{
-    background-color: #0B1D3A;
+    background: linear-gradient(99deg, rgba(6, 18, 43, 1) 46%, rgba(23, 45, 110, 1) 80%);
     color: white;
     text-align: center;
     padding: 2em;
     text-shadow: -1px 1px 1px gray;
+}
+.menu{
+    background: linear-gradient(89deg, rgb(18, 11, 78) 79%, rgb(26, 6, 58) 100%);
+}
+.menu a{
+    display: inline-block;
+    background-color: rgb(9, 37, 82);
+    text-decoration: none;
+    padding: 1em;
+    color: rgb(255, 255, 255);
+    border-radius: 0.2em;
+    min-width: 100px;
+    text-align: center;
+}
+.menu a:hover{
+    background-color: white;
+    color: black;
+    transform: scale(1.1);
 }
