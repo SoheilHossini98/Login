@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+@font-face {
+    font-family: IranYekan;
+    src: url('./Font/Font.woff');
+}
+
+* {
+    font-family: IranYekan;
+}
+
+.login2 {
+    background-color: #0b132b;
+    width: 400px;
+    border: 2px solid black;
+    border-radius: 0.2em;
+    box-shadow: 1px 25px 50px 20px rgba(0, 0, 0, 0.7);
+    padding: 1em;
+    position: relative;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%, -50%);
+}
+.login2 input {
+    display: block;
+    border-radius: 0.4em;
+    padding: 0.5em;
+    border: 1px solid gray;
+    margin: 1em 0;
+    box-sizing: border-box;
+    width: 100%;
+    color: #5bc0be;
+}
+
+.login2 input:focus {
+    outline: none;
+    box-shadow: 0 0 5px inset rgb(39, 56, 114);
+}
+
+.login2 button {
+    text-align: center;
+    width: 100%;
+    border-radius: 0.4em;
+    color: azure;
+    background-color: rgb(0, 0, 0);
+    border: none; 
+    padding: 0.5em;
+}
