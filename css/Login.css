@@ -34,7 +34,7 @@ body {
     margin: 1em 0;
     box-sizing: border-box;
     width: 100%;
-    color: #5bc0be;
+    color: #000000;
 }
 
 .login input:focus {
@@ -58,6 +58,13 @@ body {
 }
 .Signup a{
     color: aliceblue;
-    padding: 10px;
     text-decoration: none;
+    padding: 0.2em;
+}
+.login button:hover{
+    background-color: white;
+    color: #0b132b;
+}
+.Signup a:first-of-type{
+    border-left: 1px solid white ;
 }

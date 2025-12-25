@@ -16,13 +16,17 @@ body{
     text-shadow: -1px 1px 1px gray;
 }
 .menu{
-    background: linear-gradient(89deg, rgb(18, 11, 78) 79%, rgb(26, 6, 58) 100%);
+    background: linear-gradient(89deg, rgb(18, 11, 78) 79%, rgb(18, 11, 78) 79%);
+    text-align: center;
+    position: sticky;
+    top: 0;
+
 }
 .menu a{
     display: inline-block;
     background-color: rgb(9, 37, 82);
     text-decoration: none;
-    padding: 1em;
+    padding: 0.8em;
     color: rgb(255, 255, 255);
     border-radius: 0.2em;
     min-width: 100px;
@@ -32,4 +36,96 @@ body{
     background-color: white;
     color: black;
     transform: scale(1.1);
+}
+.menu2{
+    text-align: center;
+    border: 2px solid black ;
+}
+.menu2 a:last-of-type{
+    border-right: 1px solid gray ;
+}
+.menu2 a{
+    text-decoration: none;
+}
+.offer{
+    text-align: center;
+    
+}
+.offer1{
+    border-radius: 8px;
+    display: inline-block;
+    margin: 10px;
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgb(128, 128, 128) ;
+    background-color: rgb(255, 255, 255);
+}
+.offer1 img{
+    width: 100%;
+    height: auto;
+    border: 1px solid gray;
+}
+.price{
+    color: red;
+}
+.offer1 a{
+    border: 1px solid ;
+    text-decoration: none;
+    background-color:gray;
+    color: white;
+    
+}
+.offer1 a:hover{
+    translate: calc(30%,40%);
+    color:  rgb(9, 37, 82);;
+}
+.offer2{
+    display: inline-block;
+}
+.offer2 img{
+    width: 100%;
+    height: auto;
+    border: 1px solid gray ;
+}
+.offer2{
+    border-radius: 8px;
+    display: inline-block;
+    margin: 10px;
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgb(128, 128, 128) ;
+    background-color: rgb(255, 255, 255);
+}
+.offer2 a:hover{
+    translate: calc(30%,40%);
+    color:  rgb(9, 37, 82);;
+}
+.offer2 a{
+    border: 1px solid ;
+    text-decoration: none;
+    background-color:gray;
+    color: white;
+}
+.logo{
+    background-image: url('/picture/Banner.jpg');
+    width: 100%;
+    height: 20em;
+}
+.list1{
+    border: 1px solid gray;
+    width: 100%;
+    height: auto;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+}
+.list2{
+    border: 1px solid gray;
+    width: 100%;
+    height: auto;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
 }
